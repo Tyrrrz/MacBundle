@@ -121,8 +121,7 @@ internal static class IcoExtensions
 
                 using var dataStream = new MemoryStream(data, false);
 
-                var image =
-                    TryDecodePngFromIcoFrame(dataStream)
+                var image = TryDecodePngFromIcoFrame(dataStream)
                     ?? TryDecodeBmpFromIcoFrame(dataStream, width, height)
                     ?? throw new InvalidDataException(
                         $"Unsupported ICO image format at index {i}."

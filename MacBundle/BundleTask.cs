@@ -172,22 +172,19 @@ public class BundleTask : Task
 
         var properties = new BundleProperties
         {
-            Identifier =
-                BundleIdentifier?.NullIfWhiteSpace()
+            Identifier = BundleIdentifier?.NullIfWhiteSpace()
                 ?? Git.TryGetRemoteOriginUrl(TargetDirectoryPath)
                     ?.Pipe(TryResolveBundleIdentifierFromGitRemoteUrl)
                 ?? BundleName,
             Name = BundleName,
             DisplayName = BundleDisplayName?.NullIfWhiteSpace() ?? BundleName,
-            SpokenName =
-                BundleSpokenName?.NullIfWhiteSpace()
+            SpokenName = BundleSpokenName?.NullIfWhiteSpace()
                 ?? BundleDisplayName?.NullIfWhiteSpace()
                 ?? BundleName,
             ExecutableName = Path.GetFileNameWithoutExtension(TargetFilePath),
             Copyright = BundleCopyright,
             Version = BundleVersion?.NullIfWhiteSpace() ?? "1.0.0",
-            ShortVersion =
-                BundleShortVersion?.NullIfWhiteSpace()
+            ShortVersion = BundleShortVersion?.NullIfWhiteSpace()
                 ?? BundleVersion?.NullIfWhiteSpace()
                 ?? "1.0.0",
             IconName = BundleIconFilePath

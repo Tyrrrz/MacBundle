@@ -20,7 +20,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="CSharpier.MSBuild" PrivateAssets="all" />
+    <PackageReference Include="CSharpier.MsBuild" PrivateAssets="all" />
     <!-- Needs to be pinned to lowest supported version for compatibility with older SDKs -->
     <PackageReference
       Include="Microsoft.Build.Framework"

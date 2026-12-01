@@ -8,11 +8,9 @@
       <MacOSBundleName Condition="'$(MacOSBundleName)' == ''">$(Product)</MacOSBundleName>
       <MacOSBundleName Condition="'$(MacOSBundleName)' == ''">$(AssemblyName)</MacOSBundleName>
       <MacOSBundleCopyright Condition="'$(MacOSBundleCopyright)' == ''"
-        >$(Copyright)</MacOSBundleCopyright
-      >
+        >$(Copyright)</MacOSBundleCopyright>
       <MacOSBundleVersion Condition="'$(MacOSBundleVersion)' == ''"
-        >$([System.String]::Copy('$(Version)').Split('-')[0])</MacOSBundleVersion
-      >
+        >$([System.String]::Copy('$(Version)').Split('-')[0])</MacOSBundleVersion>
       <MacOSBundleIcon Condition="'$(MacOSBundleIcon)' == ''">$(ApplicationIcon)</MacOSBundleIcon>
     </PropertyGroup>
 
@@ -38,11 +36,9 @@
       <MacOSBundleName Condition="'$(MacOSBundleName)' == ''">$(Product)</MacOSBundleName>
       <MacOSBundleName Condition="'$(MacOSBundleName)' == ''">$(AssemblyName)</MacOSBundleName>
       <MacOSBundleCopyright Condition="'$(MacOSBundleCopyright)' == ''"
-        >$(Copyright)</MacOSBundleCopyright
-      >
+        >$(Copyright)</MacOSBundleCopyright>
       <MacOSBundleVersion Condition="'$(MacOSBundleVersion)' == ''"
-        >$([System.String]::Copy('$(Version)').Split('-')[0])</MacOSBundleVersion
-      >
+        >$([System.String]::Copy('$(Version)').Split('-')[0])</MacOSBundleVersion>
       <MacOSBundleIcon Condition="'$(MacOSBundleIcon)' == ''">$(ApplicationIcon)</MacOSBundleIcon>
     </PropertyGroup>
 
